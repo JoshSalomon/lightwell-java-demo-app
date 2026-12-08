@@ -91,7 +91,7 @@
         <dependency>
             <groupId>net.minidev</groupId>
             <artifactId>json-smart</artifactId>
-            <version>2.4.8</version>
+            <version>2.4.8.rhlw-00001</version>
         </dependency>
 
         <!-- Commons FileUpload 1.4 — CVE-2023-24998 -->
