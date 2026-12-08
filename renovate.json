@@ -4,17 +4,20 @@
     "config:recommended",
     "github>lightwell-experience/renovate-config:java-remediated#1.0.2"
   ],
+  "prHourlyLimit": 8,
   "packageRules": [
     {
-      "description": "Use the public Lightwell demo repository (no auth required) instead of the default Lightwell registry",
+      "description": "Look up Maven versions in private Lightwell and Maven Central",
       "matchManagers": ["custom.regex"],
       "matchDatasources": ["maven"],
       "registryUrls": [
-        "https://packages.redhat.com/lightwell/public-lightwell-demo/java/remediated/"
+        "https://packages.redhat.com/lightwell/java/remediated/",
+        "https://packages.redhat.com/lightwell/java/validated/",
+        "https://repo.maven.apache.org/maven2"
       ]
     },
     {
-      "description": "Automerge routine updates to the UBI OpenJDK build and runtime images",
+      "description": "Require review for routine UBI OpenJDK image updates",
       "matchManagers": ["dockerfile"],
       "matchDatasources": ["docker"],
       "matchFileNames": ["Containerfile"],
@@ -23,7 +26,7 @@
         "registry.access.redhat.com/ubi9/openjdk-17-runtime"
       ],
       "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
-      "automerge": true
+      "automerge": false
     }
   ]
 }
