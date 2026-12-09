@@ -98,7 +98,7 @@
         <dependency>
             <groupId>commons-fileupload</groupId>
             <artifactId>commons-fileupload</artifactId>
-            <version>1.4</version>
+            <version>1.4.0.rhlw-00001</version>
         </dependency>
 
         <!-- Commons IO 2.11.0 — CVE-2024-47554 -->
